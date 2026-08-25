@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+          // 1. Global Scope
+        var globalvar = "i am a global var";
+        let letvar = "i am a global let";
+        const canstvar = "i am a global const";
+
+         console.log(globalvar);
+        console.log(letvar);
+        console.log(canstvar);
+
+        //2.Function scope
+
+        function myFunction() {
+
+            var functionVar = "I am inside the function";
+            let functionLet = "I am inside the function";
+            const functionConst = "I am inside the function";
+
+            console.log(functionVar);
+            console.log(functionLet);
+            console.log(functionConst);
+        }
+         myFunction();
+        // 3. Accessing function variables outside the function
+        // console.log(functionVar);   // Error
+        // console.log(functionLet);   // Error
+        // console.log(functionConst); // Error
+
+
+        // 4. Block Scope
+        {
+            var blockvar = "i am inside the block";
+            let blocklet = "i am inside the block";
+            const blockconst = "i am inside the block";
+
+            console.log(blockvar);
+            console.log(blocklet);
+            console.log(blockconst);
+        }
+        
+        // 5. Accessing variables outside the block
+
+         console.log(blockvar);     // Works
+        // console.log(blockLet);   // Error
+        // console.log(blockConst); // Error 
+    </script>
+    
+</body>
+</html>
